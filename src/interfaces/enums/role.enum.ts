@@ -1,0 +1,1 @@
+export type RoleEnum = "TEACHER" | "STUDENT" | "ADMIN"

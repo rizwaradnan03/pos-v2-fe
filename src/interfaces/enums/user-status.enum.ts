@@ -1,0 +1,1 @@
+export type UserStatusEnum = "ACTIVE" | "INACTIVE" | "GRADUATE"

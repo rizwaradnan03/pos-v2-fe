@@ -1,0 +1,1 @@
+export type ClassStudentEnum = "ONGOING" | "PASSED" | "FAILED"
